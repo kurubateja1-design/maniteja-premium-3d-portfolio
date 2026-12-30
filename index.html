@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111317">
+<meta name="description" content="Kuruba Maniteja — Computer Science graduate and aspiring Java Full Stack Developer in Bengaluru. Discover my projects, skills and an interactive 3D Java architecture.">
+<title>Kuruba Maniteja — Developer Portfolio</title>
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./main.js"></script>
+<script defer src="./core.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar" id="top">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Kuruba Maniteja home"><span class="brandmark">KM<span>.</span></span><span class="brandname">Maniteja</span></a>
+    <nav id="navigation" aria-label="Main navigation"><a href="#work">Work</a><a href="#architecture">Architecture</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a href="https://github.com/KURUBA-MANITEJA" class="nav-cta" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-label="Introduction">
+  <div class="hero-grid container">
+    <div class="hero-copy">
+      <p class="eyebrow hero-role">ASPIRING JAVA FULL STACK DEVELOPER</p>
+      <h1>Kuruba<br><span>Maniteja.</span></h1>
+      <p class="hero-lead">Software, thoughtfully built.</p>
+      <p class="hero-description">Computer Science graduate focused on Java, Spring Boot and intuitive web applications.</p>
+      <a class="button light" href="#work">Explore my work</a>
+    </div>
+    <div class="hero-art">
+      <div class="core-glow" aria-hidden="true"></div>
+      <div class="core-shadow" aria-hidden="true"></div>
+      <div class="core-stage" id="core-stage">
+        <img id="core-poster" src="./assets/continuum.webp" width="1100" height="1000" alt="A silver sculptural loop surrounding a cobalt-blue core">
+        <canvas id="core" aria-label="Interactive three-dimensional titanium sculpture" hidden></canvas>
+        <p id="core-loading" class="loading" role="status">Loading 3D preview…</p>
+      </div>
+      <div class="art-controls">
+        <div><strong>Continuum</strong><span id="core-caption">Interactive 3D sculpture</span></div>
+        <button id="still-angle" type="button" class="small-control" hidden>Change view</button>
+        <div id="core-controls" class="control-group" hidden>
+          <button id="motion" type="button" class="small-control" aria-pressed="false" aria-label="Pause motion">Pause</button>
+          <button id="reset" type="button" class="small-control" aria-label="Reset 3D view">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-foot container"><span>Bengaluru, India</span><span>Java · Spring Boot · SQL · Frontend</span></div>
+</section>
+<section class="work section" id="work">
+  <div class="container">
+    <div class="section-head"><h2>Selected work.</h2><p>Two projects that bring Java, backend logic and data together.</p></div>
+    <div class="project-grid">
+      <!-- Edit these articles to change or add projects. -->
+      <article class="project">
+        <div class="project-art hostel" aria-label="Concept illustration of a hostel record system">
+          <div class="art-floor"></div>
+          <div class="record-product" aria-hidden="true">
+            <div class="record-side"><span class="record-logo">H</span><i></i><i></i><i></i><div class="record-nav-line"></div></div>
+            <div class="record-pane"><div class="record-head"><div>Hostel records</div><span>＋</span></div>
+            <div class="record-metrics"><div><span>Students</span><i></i></div><div><span>Rooms</span><i></i></div></div>
+            <div class="record-table"><div class="record-row"><b></b><i></i><i></i><em></em></div><div class="record-row"><b></b><i></i><i></i><em></em></div><div class="record-row"><b></b><i></i><i></i><em></em></div><div class="record-row"><b></b><i></i><i></i><em></em></div></div>
+            </div>
+          </div>
+          <div class="asset-caption">Concept illustration</div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">JAVA · DBMS</p>
+          <h3>Hostel Management System</h3>
+          <p>Manage student, room and fee records with a Java application and a database.</p>
+          <details><summary>View project details</summary><p>Java handles create, read, update and delete operations. A database stores the records so the application can find or update them later.</p><div class="taglist"><span>Java</span><span>DBMS</span><span>CRUD</span></div></details>
+        </div>
+      </article>
+      <article class="project">
+        <div class="project-art student" aria-label="Concept illustration of a layered Spring Boot backend">
+          <div class="art-floor"></div>
+          <div class="api-product" aria-hidden="true">
+            <div class="api-tower"><div class="api-slab"><span></span><span></span><span></span></div><div class="api-slab"><span></span><span></span><span></span></div><div class="api-slab"><span></span><span></span><span></span></div><div class="api-slab"><span></span><span></span><span></span></div></div>
+            <div class="api-terminal"><div class="terminal-dots"><i></i><i></i><i></i></div><code><b>GET</b> /students</code><div class="terminal-line"></div><code class="terminal-status">200 OK</code><div class="terminal-lines"><i></i><i></i><i></i></div></div>
+          </div>
+          <div class="asset-caption">Concept illustration</div>
+        </div>
+        <div class="project-content">
+          <p class="project-type">SPRING BOOT · REST API</p>
+          <h3>Student Management Backend</h3>
+          <p>REST APIs for student records with clear controller, service and repository layers.</p>
+          <details><summary>View project details</summary><p>The controller receives a request. The service handles logic. The repository works with the database, and Hibernate maps Java objects to stored data.</p><div class="taglist"><span>Spring Boot</span><span>Hibernate</span><span>REST APIs</span></div></details>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="architecture section" id="architecture">
+  <div class="container">
+    <div class="section-head architecture-heading"><h2>Inside a Java<br>application.</h2><p>Explore how a request travels from the browser to the database, one layer at a time.</p></div>
+    <div class="arch-grid">
+      <div class="layers-demo">
+        <div class="layer-art" aria-hidden="true">
+          <div class="layer-base"></div>
+          <div class="layer-plane active" data-plane="0"><div class="plane-lines"></div><span>Client</span></div>
+          <div class="layer-plane" data-plane="1"><div class="plane-lines"></div><span>Controller</span></div>
+          <div class="layer-plane" data-plane="2"><div class="plane-lines"></div><span>Service</span></div>
+          <div class="layer-plane" data-plane="3"><div class="plane-lines"></div><span>Repository</span></div>
+          <div class="layer-plane" data-plane="4"><div class="plane-lines"></div><span>Database</span></div>
+        </div>
+      </div>
+      <div class="architecture-copy">
+        <div class="request"><span>GET</span><code>/students/1</code></div>
+        <div class="stage-selector" aria-label="Select request stage">
+          <button type="button" class="stage active" data-stage="0" aria-pressed="true">Client</button>
+          <button type="button" class="stage" data-stage="1" aria-pressed="false">Controller</button>
+          <button type="button" class="stage" data-stage="2" aria-pressed="false">Service</button>
+          <button type="button" class="stage" data-stage="3" aria-pressed="false">Repository</button>
+          <button type="button" class="stage" data-stage="4" aria-pressed="false">Database</button>
+        </div>
+        <div class="stage-explanation" aria-live="polite"><p class="stage-count" id="stage-count">Step 1 of 5</p><h3 id="stage-title">The browser asks.</h3><p id="stage-text">The client sends a GET request asking for student ID 1.</p></div>
+        <div class="step-actions"><button id="prev-stage" class="button ghost" type="button" disabled>Previous</button><button id="next-stage" class="button light" type="button">Next step</button></div>
+        <p class="demo-note">Learning demo. No real student data is used.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section profile" id="about">
+  <div class="container profile-grid">
+    <div class="profile-intro"><h2>Building.<br>Always learning.</h2><p>I'm a Computer Science graduate looking to start my career in software development. I enjoy learning how applications work, from what users see to the data behind the screen.</p>
+      <div class="education">
+        <p class="project-type">EDUCATION</p><h3>SJB Institute of Technology</h3><p>B.Tech · Computer Science and Engineering</p><p>2022–2026 · Bengaluru</p>
+      </div>
+    </div>
+    <div class="profile-details">
+      <h3>Technical toolkit</h3>
+      <div class="skill-row"><span>Programming</span><div>Java, JavaScript</div></div>
+      <div class="skill-row"><span>Frontend</span><div>HTML, CSS, JavaScript</div></div>
+      <div class="skill-row"><span>Backend</span><div>Spring Boot, REST APIs, JPA, Hibernate</div></div>
+      <div class="skill-row"><span>Databases</span><div>MySQL, PostgreSQL, SQL</div></div>
+      <div class="skill-row"><span>Tools</span><div>IntelliJ IDEA, VS Code, Git, GitHub, Postman</div></div>
+      <h3 class="experience-title">Education &amp; experience</h3>
+      <div class="history"><strong>AI internship</strong><p>Edutainer · February–May 2026</p></div>
+      <div class="history"><strong>Advanced Java training</strong><p>Ethnotech Academic Solutions · 40-hour training</p></div>
+      <div class="history"><strong>Co-authored research paper</strong><p>Advancing Crop Production Through Machine Learning in Smart Agriculture</p></div>
+    </div>
+  </div>
+</section>
+<section class="contact" id="contact">
+  <div class="container contact-inner"><h2>Let's connect.</h2><p>I'm open to entry-level Java and software development opportunities.</p><div class="contact-buttons"><a class="button dark" href="https://www.linkedin.com/in/maniteja-kuruba-5b62522b0/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="button outline-dark" href="https://github.com/KURUBA-MANITEJA" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</section>
+</main>
+<footer><div class="container footer-inner"><span>© 2026 Kuruba Maniteja</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
